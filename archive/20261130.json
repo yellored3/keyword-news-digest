@@ -1,0 +1,87 @@
+{
+  "keyword": "취업시장과 AI",
+  "sort": "date",
+  "period_start": "2026-11-27",
+  "period_end": "2026-11-29",
+  "total_collected": 9,
+  "excluded_off_topic": 4,
+  "context_not_promoted": 0,
+  "insight_count": 5,
+  "insight_count_minimum": 5,
+  "clusters": [
+    {
+      "title": "AI 활용 부정행위 확산 → 채용·자격시험 공정성 위기, 기관·기업 대응 기술 경쟁 가속",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "법정 정년 65세 연장 추진에 'AI발 일자리 침식' 우려가 겹쳐 신규채용 축소 논쟁 심화",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "AI발 민간 취업불안이 이공계 인재를 공직으로 유인하는 신호",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "AI 헤드헌팅 스타트업 '직행', 기술직 특화 채용 플랫폼으로 외형 확장",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "정부 '국가인구전략기본계획'에 대한 후속 논평 — AI교육·재교육 축은 유지, 출산율 목표 삭제는 비판 대상",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 1,
+      "continuation_of_previous": true
+    },
+    {
+      "title": "[Who Is?] 성신여자대학교 총장 프로필 — AI융합반도체공학과 신설은 행정 현안 중 하나로만 언급, 취업시장 트렌드 분석 없음",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "남녀 임금격차 통계 — 'AI 생성 이미지'는 사진 캡션뿐, 핵심 소재와 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "대전 청년 창작자 행사 소개 — 'AI·VFX 전문기업' 멘토 소속명만 언급, 핵심 소재와 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "50대 재취업 애로 — 'Ai 생성이미지'는 사진 캡션뿐, 본문에 AI 관련 내용 없음",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    }
+  ],
+  "insight_titles": [
+    "AI 활용 부정행위 확산 → 채용·자격시험 공정성 위기, 기관·기업 대응 기술 경쟁 가속",
+    "법정 정년 65세 연장 추진에 'AI발 일자리 침식' 우려가 겹쳐 신규채용 축소 논쟁 심화",
+    "AI발 민간 취업불안이 이공계 인재를 공직으로 유인하는 신호",
+    "AI 헤드헌팅 스타트업 '직행', 기술직 특화 채용 플랫폼으로 외형 확장",
+    "정부 '국가인구전략기본계획'에 대한 후속 논평 — AI교육·재교육 축은 유지, 출산율 목표 삭제는 비판 대상"
+  ],
+  "continuity_notes": [
+    "직전 아카이브는 11/28 발행분(11/27 하루치, 1개 인사이트)이며, 이번 회차는 금~일 주말을 포함한 3일치를 다룬 연속 실행이다.",
+    "AI 부정행위·채용공정성 위기, 정년연장과 AI 침식 논쟁, AI발 공직 선호, AI 헤드헌팅 스타트업 성장 4건은 이전 회차에 없었던 신규 등장 소재다.",
+    "'국가인구전략기본계획' 소재는 11/28 발행분에서 이미 1개 인사이트로 다룬 사안이며, 이번 회차는 다른 필자의 비판적 논평으로 재등장한 것이라 완전한 신규는 아니다 — 중요도를 낮춰(★1) 반영했다.",
+    "이전 회차들에서 다룬 서울시 AI청년대책(949억원), 펄스이앤티 인도네시아 AI교육 플랫폼 수출, 법률사무원 AI활용능력 자격증 관련 후속 보도는 이번 기간에도 확인되지 않았다 — 계속 소강상태다.",
+    "수집량은 11/28 발행분 3건(1일치)에서 이번 9건(3일치)으로 늘었으나, 원문 대조 결과 실질적으로 AI·취업시장을 다룬 건은 5건이었고 나머지 4건은 AI가 사진 캡션이나 소속명으로만 등장해 제외했다."
+  ]
+}
