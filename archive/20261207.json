@@ -1,0 +1,91 @@
+{
+  "keyword": "취업시장과 AI",
+  "sort": "date",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-06",
+  "total_collected": 11,
+  "excluded_off_topic": 5,
+  "excluded_duplicate_of_previous_edition": 2,
+  "context_not_promoted": 0,
+  "insight_count": 3,
+  "insight_count_minimum": 5,
+  "clusters": [
+    {
+      "title": "AI 확산에 따른 청년·신입 채용 축소 전망 — 경총 조사(AI활용기업 393개사)",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "K-뉴딜 아카데미 채용 장려금 — 취업 공정성 훼손 우려 [사설]",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "정년 밖(시니어) 재취업 경쟁 심화, AI 증명사진 등 구직보조 도구 확산",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "정년 65세 연장법 발의 — 당정 청년 고용대책 '뒷북' 논란",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "직전(12/6) 발행분과 동일 기사(서울경제, 12/4자) 재수집 — 기간 중첩. 신규 사실 없어 재수록하지 않음."
+    },
+    {
+      "title": "AI가 바꾼 취업의 문 — 신입 실무경험 기회격차 [칼럼]",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "직전(12/6) 발행분과 동일 기사(청년일보, 12/4자) 재수집 — 기간 중첩. 신규 사실 없어 재수록하지 않음."
+    },
+    {
+      "title": "'쉬었음 청년'이 바라는 월급 액수 통계 — AI는 사진 캡션으로만 등장, 취업시장 AI 영향과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "오픈AI발 매출우려로 코스피 반락, 美 비농업고용 전망 — 증시·거시경제 분석 맥락, 국내 취업시장 AI 영향과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "수원시-수원시의회-오산시 패트롤 — 구체성 없는 당부 수준의 단신",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "오산시 고3 대상 청년정책·금융교육 — AI는 세정 빅데이터 분석 맥락으로만 등장, 취업시장과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "채권분석 칼럼(5% 금리) — AI 투자 자본지출 언급은 채권시장 수급 분석 맥락, 취업시장과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    }
+  ],
+  "insight_titles": [
+    "AI 확산에 따른 청년·신입 채용 축소 전망 — 경총 조사(AI활용기업 393개사)",
+    "K-뉴딜 아카데미 채용 장려금 — 취업 공정성 훼손 우려 [사설]",
+    "정년 밖(시니어) 재취업 경쟁 심화, AI 증명사진 등 구직보조 도구 확산"
+  ],
+  "continuity_notes": [
+    "직전 아카이브는 12/6 발행분(12/4~12/5 2일치, 2개 인사이트)이다. 이번 회차는 --auto 기간계산상 12/4(금)~12/6(일) 3일치(주말 포함)를 다뤄, 직전 회차가 이미 수집·분석한 12/4~12/5자 기사 7건이 기간 중첩으로 다시 수집됐다.",
+    "그중 '정년 65세 연장법'(서울경제)과 'AI가 바꾼 취업의 문'(청년일보) 2건은 직전 회차에서 이미 인사이트로 발행된 동일 기사이며, 오늘 새로 확인된 사실이 없어 재수록하지 않았다. 나머지 5건(쉬었음청년/오픈AI코스피/수원오산패트롤/오산청년정책/채권분석칼럼)도 직전 회차와 동일하게 비관련·단신으로 판단해 제외했다.",
+    "오늘 순수 신규 기사는 4건(12/5~12/6자)이며, 그중 경총의 AI활용기업 393개사 조사(2개 매체 보도)는 '청년·신입 채용 축소 43.7% vs 확대 38.2%', 'AI 활용역량 평가반영 90.1%' 등 구체적 수치가 처음 보도된 신규 인사이트다. K-뉴딜 아카데미 장려금 사설과 정년 밖 시니어 취업시장 기사도 신규 앵글로 인사이트 승격했다.",
+    "매체 3개 이상인 클러스터는 없었다. 경총조사(mt.co.kr)는 WebFetch로 원문 대조했고, K-뉴딜 사설(mk.co.kr)과 정년밖 시니어 기사(yonhapnewstv)는 자동 접속 차단으로 원문 확인에 실패해 NAVER API가 제공한 발췌문(description)만으로 작성했다 — 발췌문에 없는 구체적 수치·주장은 포함하지 않았다.",
+    "최소 인사이트 기준(5개)에 못 미친 3개만 발행한다 — 오늘 수집 11건 중 7건이 직전 회차와 중복(그중 2건은 이미 인사이트로 소진)이고, 순수 신규 기사 4건 중 원인/변화/함의를 모두 뒷받침할 근거를 갖춘 기사는 3건(경총조사는 2건이 한 클러스터)뿐이었기 때문이다(근거 부족)."
+  ]
+}
