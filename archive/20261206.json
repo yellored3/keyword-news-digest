@@ -1,0 +1,69 @@
+{
+  "keyword": "취업시장과 AI",
+  "sort": "date",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-05",
+  "total_collected": 7,
+  "excluded_off_topic": 5,
+  "context_not_promoted": 0,
+  "insight_count": 2,
+  "insight_count_minimum": 5,
+  "clusters": [
+    {
+      "title": "정년 65세 연장법 발의 — 당정 청년 고용대책 '뒷북' 논란, AI·첨단산업 인재 유출 우려",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3,
+      "continuation_of_previous": true
+    },
+    {
+      "title": "AI가 바꾼 취업의 문 — 신입 업무 줄며 '경력 요구하지만 쌓을 입구는 좁아지는' 모순",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "'쉬었음 청년'이 바라는 월급 액수 통계 — AI는 사진 캡션(AI 생성 이미지)으로만 등장, 취업시장 AI 영향과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "오픈AI발 매출우려로 코스피 반락, 美 비농업고용 전망 — 증시·거시경제 분석 맥락, 국내 취업시장 AI 영향과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "수원시-수원시의회-오산시 패트롤 — 이재준 시장 'AI 확산 따른 고용구조 변화 대비' 발언, 구체성 없는 당부 수준의 단신",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "오산시 고3 대상 청년정책·금융교육 — AI는 세정 빅데이터 분석 맥락으로만 등장, 취업시장과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    },
+    {
+      "title": "채권분석 칼럼(5% 금리) — AI 투자 자본지출 언급은 채권시장 수급 분석 맥락, 취업시장과 무관",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false
+    }
+  ],
+  "insight_titles": [
+    "정년 65세 연장법 발의 — 당정 청년 고용대책 '뒷북' 논란, AI·첨단산업 인재 유출 우려",
+    "AI가 바꾼 취업의 문 — 신입 업무 줄며 '경력 요구하지만 쌓을 입구는 좁아지는' 모순"
+  ],
+  "continuity_notes": [
+    "직전 아카이브는 12/4 발행분(12/3 하루치, 5개 인사이트)이며, 이번 회차는 12/4(금)~12/5(토) 2일치(주말 포함)를 다룬다.",
+    "'정년연장과 AI 일자리' 논쟁은 11/30, 12/4 발행분에서 이미 다룬 주제의 후속이다. 오늘은 더불어민주당이 실제 정년 65세 연장 개정안을 발의했다는 새 사실과, 법안 발의 다음날에야 당정 청년고용대책협의회가 열린 데 대한 '뒷북' 비판, 청년상생연대기금이 최종안에서 빠졌다는 구체적 진행상황이 신규 정보라 중요도 ★★★로 반영했다.",
+    "오늘 수집 7건 중 5건은 원문 대조 결과 AI가 이미지 캡션, 구체성 없는 정책 당부, 세정 빅데이터 분석, 채권시장 수급 분석 등 취업시장과 AI의 실질적 교차점 없이 등장해 인사이트로 승격하지 않았다.",
+    "매체 3개 이상인 클러스터는 없었고, 7건 전수를 WebFetch로 원문 대조했다 — 원문 접속 차단은 없었다.",
+    "최소 인사이트 기준(5개)에 못 미친 2개만 발행한다 — 수집 7건 중 원인/변화/함의를 모두 뒷받침할 만큼 취업시장과 AI의 실질적 교차점을 갖춘 기사가 2건뿐이었기 때문이다(근거 부족)."
+  ]
+}
