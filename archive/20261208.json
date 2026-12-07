@@ -1,0 +1,72 @@
+{
+  "keyword": "취업시장과 AI",
+  "sort": "date",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-08",
+  "total_collected": 12,
+  "excluded_off_topic": 2,
+  "excluded_unverifiable": 1,
+  "excluded_duplicate_of_previous_edition": 0,
+  "context_not_promoted": 0,
+  "insight_count": 4,
+  "insight_count_minimum": 5,
+  "clusters": [
+    {
+      "title": "청년 고용절벽 심화 — AI 노출 업종에 일자리 감소 94% 집중, 48개월 연속 감소",
+      "article_count": 3,
+      "media_count": 3,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "AI활용기업 90.1% \"지원자 AI역량 채용평가 반영\" — 신입채용 축소전망 43.7%, '꼴찌스펙' 역설",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "美 AI경제 양극화 — 고연차 구인공고 18%↑, 신입 공고는 둔화(WSJ/Indeed)",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "한경연, 2026~27년 3.9% 성장 전망 — 반도체 호황에도 청년고용 회복은 지연",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "[K우먼톡] 일본 취업 인기 — AI·엑셀·PPT 활용력이 어필 요인 중 하나로 언급",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "원문 확인 결과 일본 취업 증가의 핵심 원인은 일본의 구인난·임금상승·저입사허들이며 AI·디지털 역량은 부수적 요인으로만 언급됨 — 취업시장과 AI의 직접적 인과관계로 보기 어려워 인사이트로 승격하지 않음."
+    },
+    {
+      "title": "비스쿨디자인학원 인테리어디자인 취업반 — AI 활용 역량 요구 확산",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "원문(fntoday) 링크가 의심스러운 제3의 도메인(se-cu.com)으로 302 리다이렉트되어 안전상 원문 대조를 하지 않음 — 사실관계 미검증으로 인사이트 제외."
+    },
+    {
+      "title": "에스더기도운동 — 북한 및 국가 기도제목 (청년 취업시장 언급은 기도 항목 중 하나)",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "종교단체 기도제목 뉴스레터로, 취업시장·AI 관련 보도가 아니라 기도 항목 나열 중 일부에 불과해 완전히 주제 밖으로 제외."
+    }
+  ],
+  "insight_titles": [
+    "청년 고용절벽 심화 — AI 노출 업종에 일자리 감소 94% 집중, 48개월 연속 감소",
+    "AI활용기업 90.1% \"지원자 AI역량 채용평가 반영\" — 신입채용 축소전망 43.7%, '꼴찌스펙' 역설",
+    "美 AI경제 양극화 — 고연차 구인공고 18%↑, 신입 공고는 둔화(WSJ/Indeed)",
+    "한경연, 2026~27년 3.9% 성장 전망 — 반도체 호황에도 청년고용 회복은 지연"
+  ],
+  "shortage_reason": "오늘 수집된 12건 중 원인/변화/함의를 모두 뒷받침하는 근거를 갖춘 클러스터는 4개뿐이었다. 5번째 후보였던 일본취업 기사는 AI가 부수적 언급에 그쳐 승격하지 않았고, 인테리어디자인학원 기사는 원문 링크가 의심스러운 제3 도메인으로 리다이렉트되어 안전상 검증을 포기했다.",
+  "diff_vs_previous": "직전(12/7 발행, 12/4~12/6) 회차와 기간이 겹치지 않는 완전 신규 기간(12/7 하루치)이다. 경총 조사(AI활용기업 393/395개사)는 직전 회차에서도 다룬 동일 설문이나, 오늘은 'AI 활용역량 채용평가 반영 90.1%'와 '자소서 AI역량 도배의 역설(꼴찌스펙)'이라는 새 각도의 보도가 추가돼 별도 인사이트로 유지했다. 美 AI경제 양극화(WSJ/Indeed)와 한경연 성장전망은 이번 회차에 처음 등장한 신규 클러스터다."
+}
