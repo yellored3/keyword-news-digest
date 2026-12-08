@@ -1,0 +1,58 @@
+{
+  "keyword": "취업시장과 AI",
+  "sort": "date",
+  "period_start": "2026-12-08",
+  "period_end": "2026-12-09",
+  "total_collected": 6,
+  "excluded_off_topic": 1,
+  "excluded_unverifiable": 0,
+  "excluded_duplicate_of_previous_edition": 0,
+  "context_not_promoted": 0,
+  "insight_count": 4,
+  "insight_count_minimum": 5,
+  "clusters": [
+    {
+      "title": "한경연, 내년 3.9% 성장(반도체 제외 1.6%) — AI발 신입 직무 대체가 청년고용 회복 제약",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "캐치 '올해의 기업' 투표 — SK하이닉스 AI·HBM 수혜로 1위권 진입, 당근마켓 3년째 10위권 밖",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "목포 AI메타버스센터, 177명 인재 배출·131명 취업 지원",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 1
+    },
+    {
+      "title": "AI 시대의 역설 — 소통 못하면 취업 어렵다(미국 취업시장, 소프트스킬 강조)",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 1
+    },
+    {
+      "title": "2026 대한민국 청년공감대상 — 김민서 청년대표, 청년정책 사각지대·AI 공정경쟁 언급",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "원문 대조 결과 AI는 '공정한 경쟁의 기준을 지키는 일'이라는 수사적 언급 한 줄로만 등장하고 기사 핵심은 청년정책 사각지대·형평성이어서, 취업시장과 AI의 직접적 인과관계로 보기 어려워 인사이트로 승격하지 않음."
+    }
+  ],
+  "insight_titles": [
+    "한경연, 내년 3.9% 성장(반도체 제외 1.6%) — AI발 신입 직무 대체가 청년고용 회복 제약",
+    "캐치 '올해의 기업' 투표 — SK하이닉스 AI·HBM 수혜로 1위권 진입, 당근마켓 3년째 10위권 밖",
+    "목포 AI메타버스센터, 177명 인재 배출·131명 취업 지원",
+    "AI 시대의 역설 — 소통 못하면 취업 어렵다(미국 취업시장, 소프트스킬 강조)"
+  ],
+  "shortage_reason": "오늘 수집 6건 중 사실상 5개 클러스터로 나뉘었으나, 청년공감대상 발언 클러스터는 AI가 부수적 수사로만 등장해 인사이트로 승격하지 않아 4개만 발행한다(근거 부족).",
+  "diff_vs_previous": "직전(12/8 발행, 12/7 하루치, 4개 인사이트) 대비 캐치 투표·목포 AI메타버스센터·AI 소통역량 3개는 신규 클러스터다. 한경연 성장률 전망은 직전 회차와 동일 보고서의 연속 보도이지만, 오늘은 'AI 확산→신입 직무 대체→채용방식 변화' 인과 메커니즘이 명시적으로 추가돼 별도 인사이트로 유지했다. 매체 3개 이상 클러스터는 없었다. 목포 AI메타버스센터(kjdaily, 503)와 AI 소통역량(radiokorea, 403) 기사는 원문 접속이 반복 실패해 NAVER API 발췌문만으로 작성했다."
+}
