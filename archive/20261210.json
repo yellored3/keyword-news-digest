@@ -1,0 +1,86 @@
+{
+  "keyword": "취업시장과 AI",
+  "sort": "date",
+  "period_start": "2026-12-09",
+  "period_end": "2026-12-10",
+  "total_collected": 10,
+  "excluded_off_topic": 2,
+  "excluded_unverifiable": 1,
+  "excluded_duplicate_of_previous_edition": 0,
+  "context_not_promoted": 1,
+  "insight_count": 5,
+  "insight_count_minimum": 5,
+  "clusters": [
+    {
+      "title": "美 신입채용 1순위는 소통력, AI활용력은 꼴찌 — '자동화의 역설'",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "한국노동연구원 \"내년 취업자 +17.8만명\" 전망 — AI투자 기조 변화를 하방위험으로 지목",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "민주당, 청년 고용절벽 대응 — AI·반도체 투자-채용 연계 제도화 요구",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "포항상공회의소, 지자체 연계 'AI활용 면접·취업 캠프' 운영",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "강원 채용계획 전년대비 12.2%↓ — 경기위축+AI대체 우려 겹치며 전문직군 쏠림",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "이스트에이드, AI 사진서비스 '미브' 웹 출시 — 취업용 프로필 시장 공략",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "원문 대조 결과 사실관계는 맞지만 단일 기업의 서비스 홍보성 기사로, 취업시장 구조에 대한 원인/변화/함의를 뒷받침하기엔 비중이 낮아 핵심 인사이트 5개에는 포함하지 않음(context_not_promoted)."
+    },
+    {
+      "title": "교도소 '교정 투자' 재계산 — 취업·노동시장 참여는 부수적 언급",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "교정·공공정책 비용 논의가 기사의 핵심이며 '취업'은 세수 효과를 설명하는 한 문장으로만 등장, AI와 취업시장의 직접적 관계를 다루지 않아 제외(off_topic)."
+    },
+    {
+      "title": "동국대 '생전예수재' 행사 — AI는 공덕카드 디자인 도구로만 언급",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "불교 행사(진로 불안 해소 목적) 소개가 핵심이며 AI는 카드 디자인 제작 수단으로 한 차례 언급될 뿐 취업시장과의 인과관계가 없어 제외(off_topic)."
+    },
+    {
+      "title": "채용 플랫폼 선호도 조사 — AI·방산·뷰티 성장산업 경쟁 심화 (추정)",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "원문(sedaily.com) 접속이 403 오류로 반복 실패해 NAVER API 발췌문만으로는 AI 산업 관련 구체적 주장을 검증할 수 없어 제외(unverifiable)."
+    }
+  ],
+  "insight_titles": [
+    "美 신입채용 1순위는 소통력, AI활용력은 꼴찌 — '자동화의 역설'",
+    "한국노동연구원 \"내년 취업자 +17.8만명\" 전망 — AI투자 기조 변화를 하방위험으로 지목",
+    "민주당, 청년 고용절벽 대응 — AI·반도체 투자-채용 연계 제도화 요구",
+    "포항상공회의소, 지자체 연계 'AI활용 면접·취업 캠프' 운영",
+    "강원 채용계획 전년대비 12.2%↓ — 경기위축+AI대체 우려 겹치며 전문직군 쏠림"
+  ],
+  "diff_vs_previous": "직전(12/9 발행, 12/8~12/9 종합, 4개 인사이트) 대비 5개 모두 신규 클러스터다. 다만 '美 신입채용 소통력 vs AI활용력' 테마는 직전 회차의 '한경연 — AI발 신입 직무 대체' 및 12/9자 '소통 못하면 취업 어렵다' 인사이트와 같은 축(AI 확산이 신입 채용 역량 기준을 재편)을 잇는 반복·강화 신호로 판단해 비중을 유지했다. 노동연구원의 '내년 취업자 전망·AI투자 하방위험' 역시 직전 회차 한경연 성장전망(반도체 편중·청년고용 제약)과 같은 기관 간 교차 확인 성격이다. 매체 3개 이상 클러스터는 없었다(포항상공회의소 캠프가 2개 매체로 최다)."
+}
