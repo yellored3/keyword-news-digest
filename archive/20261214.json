@@ -1,0 +1,79 @@
+{
+  "keyword": "취업시장과 AI",
+  "sort": "date",
+  "period_start": "2026-12-11",
+  "period_end": "2026-12-14",
+  "total_collected": 8,
+  "excluded_off_topic": 2,
+  "excluded_unverifiable": 0,
+  "excluded_duplicate_of_previous_edition": 0,
+  "context_not_promoted": 1,
+  "insight_count": 5,
+  "insight_count_minimum": 5,
+  "clusters": [
+    {
+      "title": "AI 면접관이 채용 설계를 바꾼다 — 결과보다 '해결 과정'을 평가",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "AI 데이터센터 건설붐 — 대졸 대신 전기기술자·용접공 몸값 뛴다",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "AI發 경력직 선호가 한국 청년 '일본행 엑소더스' 부채질",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 3
+    },
+    {
+      "title": "현대차그룹 8.5조 협력사 투자 — AI·스마트공장 인력 48만명 양성, 그러나 AI산업은 반도체 편중",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "AI 시대에도 학벌주의는 꺾이지 않는다 — '디지털형 이력 편집'만 정교해져",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2
+    },
+    {
+      "title": "보건 복지업이 고용 버팀목, 청년 채용은 위축 (여성경제신문)",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "돌봄 인력 고령화·청년 전문직 고용위축을 다루나 본문에 AI 언급이 전혀 없어 원인/변화/함의를 AI 축으로 답할 수 없음. 제외(off_topic)."
+    },
+    {
+      "title": "춘천 AI-VFX 아카데미 106명 수료 (스포츠서울)",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "AI는 생성형 콘텐츠 실습 도구로만 등장. 단일 지역 교육행사 성과 소개 기사로, 노동시장 전체에 대한 원인/변화/함의 중 어느 것도 구체적 근거로 답하기 어려움. 제외(context_not_promoted)."
+    },
+    {
+      "title": "[사설] '벼랑 끝'에 선 자영업자들 (스카이데일리)",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "NAVER 검색 스니펫에는 'AI가 취업시장에 영향을 끼친다 · 전문·과학기술서비스업 취업자 10만5천명 감소' 문구가 있었으나, 원문 전체(euc-kr 디코딩 후 본문 확인)에는 AI 언급이 전혀 없고 자영업 폐업률·부채·OECD 비교만 다룸. 검색 스니펫과 실제 원문 불일치로 판단, 제외(off_topic)."
+    }
+  ],
+  "insight_titles": [
+    "AI 면접관이 채용 설계를 바꾼다 — 결과보다 '해결 과정'을 평가",
+    "AI 데이터센터 건설붐 — 대졸 대신 전기기술자·용접공 몸값 뛴다",
+    "AI發 경력직 선호가 한국 청년 '일본행 엑소더스' 부채질",
+    "현대차그룹 8.5조 협력사 투자 — AI·스마트공장 인력 48만명 양성, 그러나 AI산업은 반도체 편중",
+    "AI 시대에도 학벌주의는 꺾이지 않는다 — '디지털형 이력 편집'만 정교해져"
+  ],
+  "diff_vs_previous": "직전 회차(12/11 발행, 12/10 하루치, 3개 인사이트) 대비 오늘 5개 인사이트는 모두 새로 등장한 클러스터다. 'AI 역량평가·AI 면접관 확산'과 'AI發 경력직 선호·신입문 좁아짐'은 각각 12/3·12/8 회차, 12/1·12/6·12/11 회차에서 이어져 온 반복·강화 테마이며, 이번에는 기업의 구체적 과제 설계 사례(롯데 AX 챌린지)와 해외취업 통계(일본 취업 엑소더스)라는 새 근거로 보강됐다. 'AI 데이터센터 건설붐에 따른 기술직 수요 증가'와 '학벌주의 지속'은 이번에 새로 등장한 테마다. '현대차 협력사 투자'도 신규 등장 테마로, 기존 '반도체 호황' 관련 인사이트(12/8)와 맥을 같이 하되 AI산업의 반도체 편중 구조(하드웨어 기업 수출비중 98.1%)를 수치로 보강했다."
+}
