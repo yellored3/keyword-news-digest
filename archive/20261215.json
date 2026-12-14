@@ -1,0 +1,103 @@
+{
+  "keyword": "취업시장과 AI",
+  "search_keywords": ["취업시장과 AI", "AI 채용", "AI 일자리", "AI 직무 변화", "AI 인재 수요", "AI 재교육", "AI 신직업"],
+  "sort": "date",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-14",
+  "total_raw_collected": 980,
+  "total_collected": 38,
+  "excluded_off_topic_bulk": 942,
+  "excluded_off_topic_bulk_note": "980건 중 다수(통신3사 '모두의 AI' 서비스 출시 보도 63건, 지자체·공공기관의 범용 'AI 역량강화' 행사성 보도자료, AI 기술/주가 뉴스 등)는 매체 수·내용을 검토한 결과 취업시장과의 구체적 연결고리가 없어 개별 카탈로그화하지 않고 일괄 제외했다. 매체 2곳 이상이거나 7개 키워드 중 좁은 키워드('취업시장과 AI','AI 재교육' 등)에 매칭된 클러스터는 모두 수동 검토했다.",
+  "insight_count": 5,
+  "insight_count_minimum": 5,
+  "audience": "일반인(구직자·직장인·학생·학부모)",
+  "clusters": [
+    {
+      "title": "청년 고용보험 가입자 51개월째 '역대 최장' 감소 — 노동부, AI 확산을 공식 원인으로 지목",
+      "article_count": 22,
+      "media_count": 20,
+      "is_insight": true,
+      "importance": 3,
+      "perspective": "위협"
+    },
+    {
+      "title": "AI 전환하는 은행의 '세대교체' — NH농협은행, 희망퇴직보다 AI·디지털 인력 신규채용이 더 많다",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": true,
+      "importance": 2,
+      "perspective": "변화"
+    },
+    {
+      "title": "직장인 10명 중 7명 '팀 동료는 사람보다 AI' — 이유 1위는 '감정노동 감소'",
+      "article_count": 4,
+      "media_count": 4,
+      "is_insight": true,
+      "importance": 2,
+      "perspective": "변화"
+    },
+    {
+      "title": "우리금융, 청년 56명을 'AI 금융인재'로 키워 취업까지 연계",
+      "article_count": 4,
+      "media_count": 4,
+      "is_insight": true,
+      "importance": 2,
+      "perspective": "기회"
+    },
+    {
+      "title": "직업계고 교과서에 'AI 에이전트 엔지니어링'이 등장했다 — KOSA 교과개편",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": true,
+      "importance": 2,
+      "perspective": "대응"
+    },
+    {
+      "title": "현대차·기아 전기차 세액공제 협력사 8.5조원 투입",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": false,
+      "note": "직전 회차(12/14 발행, 12/11~12/13 3일치)에서 같은 8.5조원 수치로 이미 다룬 '현대차그룹 협력사 투자·AI 인력양성' 인사이트와 동일 사건. 새 수치·새 전개가 없어 제외."
+    },
+    {
+      "title": "AI 데이터센터발 설비·기계설비 인력난 (설비인력양성업체 세액공제, 하이테크 토탈 솔루션 업체 탐방)",
+      "article_count": 2,
+      "media_count": 2,
+      "is_insight": false,
+      "note": "직전 회차(12/14 발행)에서 다룬 'AI 데이터센터 건설붐 — 전기기술자·용접공 몸값' 테마와 같은 축. 새 데이터·새 출처·새 전개가 없어 제외."
+    },
+    {
+      "title": "'모두의 AI'(SKT·KT·카카오 통신 3사 국민 AI 비서 서비스) 출시",
+      "article_count": 63,
+      "media_count": 56,
+      "is_insight": false,
+      "note": "매체 수는 가장 많지만 통신3사의 신규 AI 서비스 출시 자체를 다룰 뿐 취업시장·고용에 미치는 영향에 대한 구체적 근거가 기사에 없어 off_topic으로 제외. 예외적으로 '[JOB리포트]' 계열 1건만 취업시장 연결 맥락이 있었으나 별도 단일 클러스터로 아래에 포함."
+    },
+    {
+      "title": "[JOB리포트] AI가 대체하기엔 아직, 안 쓰기엔 이미 늦었다 — 과도기 취업시장 르포",
+      "article_count": 1,
+      "media_count": 1,
+      "is_insight": false,
+      "note": "뉴스투데이 단독 르포성 기사로 내용은 좋으나, 이미 선정된 5개 인사이트와 논지가 겹치고(청년 고용 위축) 매체 1곳뿐이라 5개 한도 내에서 우선순위가 밀려 context_not_promoted."
+    }
+  ],
+  "insight_titles": [
+    "청년 고용보험 가입자 51개월째 '역대 최장' 감소 — 노동부, AI 확산을 공식 원인으로 지목",
+    "AI 전환하는 은행의 '세대교체' — NH농협은행, 희망퇴직보다 AI·디지털 인력 신규채용이 더 많다",
+    "직장인 10명 중 7명 '팀 동료는 사람보다 AI' — 이유 1위는 '감정노동 감소'",
+    "우리금융, 청년 56명을 'AI 금융인재'로 키워 취업까지 연계",
+    "직업계고 교과서에 'AI 에이전트 엔지니어링'이 등장했다 — KOSA 교과개편"
+  ],
+  "perspective_breakdown": { "위협": 1, "기회": 1, "변화": 2, "대응": 1 },
+  "excluded_duplicate_of_previous_edition": [
+    {
+      "topic": "현대차·기아 전기차 세액공제 협력사 8.5조원 투입",
+      "duplicate_of": "archive/20261214.json의 '현대차그룹 8.5조 협력사 투자' 인사이트"
+    },
+    {
+      "topic": "AI 데이터센터발 설비·기계설비 인력난",
+      "duplicate_of": "archive/20261214.json의 'AI 데이터센터 건설붐 — 전기기술자·용접공 몸값' 인사이트"
+    }
+  ],
+  "diff_vs_previous": "직전 회차(12/14 발행, 12/11~12/13 3일치, 5개 인사이트) 대비 오늘 5개 인사이트는 모두 새로 등장한 클러스터다. '경력직 선호·AI 확산에 따른 청년 고용 위축' 테마는 12/1·12/6·12/8·12/9·12/10·12/11·12/14 등 여러 회차에서 반복돼 온 축이지만, 오늘은 고용노동부가 2026년 11월 월간 공식 통계 발표에서 AI 확산을 처음으로 명시적 원인으로 지목했고 51개월 역대 최장 기록을 새로 경신했다는 점에서 새 데이터로 판단해 포함했다. 'NH농협은행 AI 전환·세대교체', '직장인 AI 동료 선호 설문', '우리금융 청년 AI인재 양성·취업연계', '직업계고 AI·SW 교과개편(KOSA)'은 모두 이번 회차에 새로 등장한 테마다. 반면 '현대차 8.5조 협력사 투자'와 'AI 데이터센터발 기술직 인력난'은 직전 회차(12/14)와 동일하거나 같은 축의 재탕이라 중복 제외했다."
+}
